@@ -1,0 +1,26 @@
+{
+  "name": "ریاضی نهم هوشمند - فصل ۴: توان و ریشه",
+  "short_name": "ریاضی نهم AI",
+  "description": "پلتفرم هوشمند آموزش ریاضی پایه نهم ایران با معلم هوش مصنوعی، شبیه‌ساز گرافیکی و گیمیفیکیشن",
+  "start_url": "/",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "fa-IR",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='36' fill='%234f46e5'/><text x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='88' font-family='sans-serif' font-weight='bold'>√xⁿ</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='96' fill='%234f46e5'/><text x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='220' font-family='sans-serif' font-weight='bold'>√xⁿ</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
